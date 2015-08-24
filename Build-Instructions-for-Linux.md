@@ -1,5 +1,3 @@
-#Installation
-
 ##Dependencies
 There are essentially three major dependencies that are required:
 
