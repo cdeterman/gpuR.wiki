@@ -13,7 +13,7 @@ Note - the package will install if you dependencies 1 & 3 but it will be essenti
 ### OpenCL 
 OpenCL should be present by default but you likely will not have the C++ API. This is required currently until I find a cleaner way to include this (possibly in the includes of this package, TBD).
 
-You can download it on the Khronos downloads page [here](https://www.khronos.org/registry/cl/) which provides all the OpenCL headers. You will want whichever is the most recent version you currently have. To find this out, on a Mac OSX 10.10 you open the /System/Library/Frameworks/OpenCL.framework/Headers/cl.h file in your favorite text editor and find the /* OpenCL Version */ section. Choose the highest version, download the corresponding cl.hpp file and put it in that directory.
+You can download it on the Khronos downloads page [here](https://www.khronos.org/registry/cl/) which provides all the OpenCL headers. You will want whichever is the most recent version you currently have. To find this out, on a Mac OSX 10.10 you open the `/System/Library/Frameworks/OpenCL.framework/Headers/cl.h` file in your favorite text editor and find the `/* OpenCL Version */` section. Choose the highest version, download the corresponding `cl.hpp` file and put it in that directory.
 
 ### SDK
 You will also need an appropriate SDK installed for the GPU you have installed.  Most functions will work on the CPU but you likely are installing this to use a GPU.  I personally do not have a Mac so I am unable to provide further documentation at this time.  Would love any contributions by those with additional experience.
