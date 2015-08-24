@@ -15,8 +15,13 @@ all(C == gpuC)
 [1] TRUE
 ```
 
-I also recommend you read the vignette I included with this package to get a better understanding of its' capabilities.
+##Installation Instructions
+* [Linux](https://github.com/cdeterman/gpuR/wiki/Build-Instructions-for-Linux)
+* [OSX](https://github.com/cdeterman/gpuR/wiki/Build-Instructions-for-OSX)
+* Windows - currently unsupported
 
+##Using gpuR
+Following installation, I recommend reading the included vignette
 ```r
 vignette("gpuR")
 ```
