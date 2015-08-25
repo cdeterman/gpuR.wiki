@@ -15,6 +15,8 @@ Up-to-date Card
 
 ## NVIDIA GPU
 
+####<u>New Card</u>
+
 If you are fortunate enough to have a very recent NVIDIA card that you can use the most recent drivers. This install is quite simple:
 
 ### Install OpenCL headers and NVIDIA driver
@@ -37,7 +39,7 @@ sudo apt-get install cuda
 ```
 It is recommended to restart your computer after this installation completes.
 
-Older Card
+####<u>Older Card</u>
 
 If you have an older card that doesn't support the newest drivers then it is more complicated.  The following work-flow has proven successful for me on Ubuntu:
 
@@ -53,7 +55,7 @@ If you have an older card that doesn't support the newest drivers then it is mor
 10. Update PATH to include /usr/local/cuda-6.5/bin and LD_LIBRARY_PATH to include /usr/local/cuda-6.5/lib64
 11. Reboot again
 
-## AMD Driver
+## AMD GPU
 
 If you are using a AMD GPU, the following has proven to work for me on Ubuntu.
 
@@ -61,14 +63,15 @@ If you are using a AMD GPU, the following has proven to work for me on Ubuntu.
 2. Install current fglrx drivers (sudo apt-get install fglrx-updates)
 3. Install opencl-headers (sudo apt-get install opencl-headers)
 
+##<u>gpuR package install</u>
 
 Once your driver is installed you can install the `gpuR` package.
 
-##Stable
+###Stable
 Will be posted to CRAN following completion of version 1.0.0
 Development
 
-##Unstable
+###Unstable
 ```r
 # Dev RViennaCL
 devtools::install_github("cdeterman/RViennaCL")
