@@ -5,7 +5,7 @@ There are essentially three major dependencies that are required:
 2. An OpenCL SDK specific to your GPU vender (AMD, NVIDIA, Intel, etc.)
 3. A compiler that supports C++11 (e.g. template aliases)
 
-Note - the package will install if you dependencies 1 & 3 but it will be essentially non-functional.  However you will need to install `opencl-dev` so you have libOpenCL for the compiler.
+Note - the package will install if you dependencies 1 & 3 but it will be essentially non-functional.  However you will need to install `opencl-dev` or `ocl-icd-opencl-dev` so you have libOpenCL for the compiler.
 
 The only verified installations at present consisted of using a NVIDIA 970 GTX or a AMD Radeon Graphics Card on a Ubuntu 14.04 system. The installation consisted of:
 Note, you currently can only have one type installed (NVIDIA or AMD)
