@@ -1,0 +1,1 @@
+Unfortunately Windows is not currently supported.  The current [Rtools](https://cran.r-project.org/bin/windows/Rtools/) uses an older g++ compiler (4.9.3) and therefore doesn't fully support C++11.  Once this happens, this package should be able to be built similarly to the other OS.
