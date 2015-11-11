@@ -1,1 +1,31 @@
-Unfortunately Windows is not currently supported.  The current [Rtools](https://cran.r-project.org/bin/windows/Rtools/) uses an older g++ compiler (4.9.3) and therefore doesn't fully support C++11.  Once this happens, this package should be able to be built similarly to the other OS.
+##Dependencies
+There are essentially three major dependencies that are required:
+
+1. An OpenCL SDK specific to your GPU vender (AMD, NVIDIA, Intel, etc.)
+2. OpenCL headers (likely part of your SDK in #1 but can be found at Khronos.org)
+3. [Rtools](https://cran.r-project.org/bin/windows/Rtools/) (for compiling the C++ code)
+4. The environmental variables `OPENCL_INC` and `OPENCL_LIB` pointing towards your opencl headers
+and opencl library (OpenCL.dll) respectively.
+
+###<u>Installing an SDK</u>
+* AMD - The latest AMD SDK on their [website](http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-processing-app-sdk/)
+* NVIDIA - The latest CUDA SDK at [NVIDIA](https://developer.nvidia.com/cuda-downloads)
+
+You should be able to download and install your required SDK by following the installation instructions.
+
+###<u>gpuR package install</u>
+If you haven't set your `OPENCL_INC` and `OPENCL_LIB` environmental variables globally on your machine you can easily set them within R.
+
+```r
+Sys.setenv(OPENCL_INC = "/path/to/opencl/headers/")
+Sys.setenv(OPENCL_LIB = "/path/to/opencl/library/")
+```
+
+Then you should be able to install `gpuR` normally:
+
+```r
+install.packages('gpuR')
+```
+
+
+
