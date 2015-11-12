@@ -14,11 +14,12 @@ and opencl library (OpenCL.dll) respectively.
 You should be able to download and install your required SDK by following the installation instructions.
 
 ###<u>gpuR package install</u>
-If you haven't set your `OPENCL_INC` and `OPENCL_LIB` environmental variables globally on your machine you can easily set them within R.
+If you haven't set your `OPENCL_INC` and `OPENCL_LIB` environmental variables globally on your machine you can easily set them within R with respect to your specific architecture.
 
 ```r
 Sys.setenv(OPENCL_INC = "/path/to/opencl/headers/")
-Sys.setenv(OPENCL_LIB = "/path/to/opencl/library/")
+Sys.setenv(OPENCL_LIB32 = "/path/to/opencl/library/x86")
+Sys.setenv(OPENCL_LIB64 = "/path/to/opencl/library/x86_64")
 ```
 
 Then you should be able to install `gpuR` normally:
