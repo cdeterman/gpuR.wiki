@@ -1,10 +1,10 @@
 ##Dependencies
-There are essentially three major dependencies that are required:
+There are a few dependencies that are required:
 
 1. An OpenCL SDK specific to your GPU vender (AMD, NVIDIA, Intel, etc.)
 2. OpenCL headers (likely part of your SDK in #1 but can be found at Khronos.org)
 3. [Rtools](https://cran.r-project.org/bin/windows/Rtools/) (for compiling the C++ code)
-4. The environmental variables `OPENCL_INC` and `OPENCL_LIB` pointing towards your opencl headers
+4. The environmental variables `OPENCL_INC` and `OPENCL_LIB32`/`OPENCL_LIB64` pointing towards your opencl headers
 and opencl library (OpenCL.dll) respectively.
 
 ###<u>Installing an SDK</u>
