@@ -12,6 +12,11 @@ Note, you currently can only have one type installed (NVIDIA or AMD)
 NVIDIA Driver and CUDA/OpenCL
 Up-to-date Card
 
+## Install OpenCL headers
+```sh
+# Install OpenCL headers
+sudo apt-get install opencl-headers
+```
 
 ## NVIDIA GPU
 
@@ -19,17 +24,13 @@ Up-to-date Card
 
 If you are fortunate enough to have a very recent NVIDIA card that you can use the most recent drivers. This install is quite simple:
 
-### Install OpenCL headers and NVIDIA driver
-```sh
-# Install OpenCL headers
-sudo apt-get install opencl-headers
-
+```
 # Install NVIDIA Drivers and CUDA
 sudo add-apt-repository -y ppa:xorg-edgers/ppa
 sudo apt-get update
 sudo apt-get install nvidia-346 nvidia-settings
 ```
-### Download and install CUDA toolkit
+##### Download and install CUDA toolkit
 You can download the `.deb` file from NVIDIA [here](https://developer.nvidia.com/cuda-downloads)
 and install the repository with:
 ```sh
