@@ -28,7 +28,9 @@ You will also need an appropriate SDK installed for the GPU you have installed. 
 Once the above dependencies are met, you can install `gpuR`
 
 ###Stable
-Will be posted to CRAN following completion of version 1.0.0 Development
+```
+install.packages('gpuR')
+```
 
 ###Unstable
 ```r
