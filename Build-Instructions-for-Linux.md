@@ -44,7 +44,14 @@ It is recommended to restart your computer after this installation completes.
 If you have an older card that doesn't support the newest drivers then it is more complicated.  The following work-flow has proven successful for me on Ubuntu:
 
 1. Purge any existing nvidia and cuda implementations (sudo apt-get purge cuda* nvidia-*)
-2. Download appropriate CUDA toolkit for the specific card. You can figure this out by first checking which NVIDIA driver is compatible with your card by searching for it in NVIDIA's Driver Downloads. Then check which cuda toolkit is compatible with the driver from this Backward Compatibility Table The cuda-6.5 toolkit was appropriate for me which you can download from the CUDA toolkit archive. Once downloaded, run the .run file.
+2. Download appropriate CUDA toolkit for the specific card.  You can figure 
+this out by first checking which NVIDIA driver is compatible with your card
+by searching for it in [NVIDIA's Driver Downloads](http://www.nvidia.com/Download/index.aspx?lang=en-us).
+Then check which cuda toolkit is compatible with the driver from this
+[Backward Compatibility Table](http://docs.roguewave.com/totalview/8.14.1/html/index.html#page/User_Guides/totalviewug-about-cuda.31.4.html)
+The cuda-6.5 toolkit was appropriate for me which you can download from the 
+[CUDA toolkit archive](https://developer.nvidia.com/cuda-toolkit-archive).
+Once downloaded, run the .run file.
 3. Reboot computer
 4. Switch to ttyl (Ctrl-Alt-F1)
 5. Stop the X server (`sudo stop lightdm`)
