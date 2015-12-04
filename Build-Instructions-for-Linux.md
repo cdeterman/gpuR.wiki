@@ -83,8 +83,9 @@ sudo apt-get install opencl-headers
 Once your driver is installed you can install the `gpuR` package.
 
 ###Stable
-Will be posted to CRAN following completion of version 1.0.0
-Development
+```r
+install.packages('gpuR')
+```
 
 ###Unstable
 ```r
