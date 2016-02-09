@@ -18,7 +18,7 @@ all(C == gpuC)
 ##Installation Instructions
 * [Linux](https://github.com/cdeterman/gpuR/wiki/Build-Instructions-for-Linux)
 * [OSX](https://github.com/cdeterman/gpuR/wiki/Build-Instructions-for-OSX)
-* Windows - currently unsupported
+* [Windows](https://github.com/cdeterman/gpuR/wiki/Build-Instructions-for-Windows)
 
 ##Using gpuR
 Following installation, I recommend reading the included vignette
