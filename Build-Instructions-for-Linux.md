@@ -34,7 +34,7 @@ sudo apt-get install nvidia-346 nvidia-settings
 You can download the `.deb` file from NVIDIA [here](https://developer.nvidia.com/cuda-downloads)
 and install the repository with:
 ```sh
-sudo dpkg -i cuda-repo-ubuntu1404_7.0-28_amd64.deb
+sudo dpkg -i cuda-repo-ubuntu1404_7.5-18_amd64.deb
 sudo apt-get update
 sudo apt-get install cuda
 ```
