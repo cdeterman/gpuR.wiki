@@ -1,5 +1,3 @@
-# Crowd Sourced Testing
-
 I have taken measures to test as much of this package as possible and will continue to add more tests as the package develops.  However, the fact that this package is intended to be used on different hardware inherently limits the extent of my testing (e.g different OS, GPU's, and OpenCL platforms).
 
 As such, I am depending on the R user community to provide feedback on their experience installing and using this package.  There are several levels of involvement a given user can choose.
