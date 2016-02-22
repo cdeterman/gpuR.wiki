@@ -35,4 +35,6 @@ Ideally a user would be willing to at least troubleshoot the problem down to a s
 1. If unit testing fails - try running individual test files e.g. ```devtools::test_file("tests/testthat/test_cpu_deepcopy.R")```.  **Note** - assumes in `gpuR` directory
 
 
+### Community 
+
 I have a gitter account setup for the package [here](https://gitter.im/cdeterman/gpuR).  Designated channels for [development](https://gitter.im/cdeterman/gpuR/development) and [testing](https://gitter.im/cdeterman/gpuR/Tested_GPUs) discussions are also provided.  I am hoping that is will prove valuable so I can communicate with users (and with each other) more easily without cluttering the 'Issues' until a formal Issue is necessary.
