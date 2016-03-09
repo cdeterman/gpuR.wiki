@@ -16,6 +16,7 @@ all(C == gpuC)
 ```
 
 ##Installation Instructions
+* [Generic](https://github.com/cdeterman/gpuR/wiki/Build-Instructions)
 * [Linux](https://github.com/cdeterman/gpuR/wiki/Build-Instructions-for-Linux)
 * [OSX](https://github.com/cdeterman/gpuR/wiki/Build-Instructions-for-OSX)
 * [Windows](https://github.com/cdeterman/gpuR/wiki/Build-Instructions-for-Windows)
