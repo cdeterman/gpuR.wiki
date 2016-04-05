@@ -22,6 +22,8 @@ Sys.setenv(OPENCL_LIB32 = "/path/to/opencl/library/x86")
 Sys.setenv(OPENCL_LIB64 = "/path/to/opencl/library/x86_64")
 ```
 
+**PLEASE NOTE** that you don't want to pass the `CL` path directory.  You want the directory just above it so the configure script can work appropriately.
+
 Then you should be able to install `gpuR` normally:
 
 ```r
