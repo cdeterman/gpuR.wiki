@@ -23,10 +23,17 @@ sudo mv cl.hpp /System/Library/Frameworks/OpenCL.framework/Headers/cl.hpp
 
 #### Note for El Capitan Users
 
-If you are using OSX 11.11 (El Capitan), you may need to disable System Integrity Protection (SIP) temporarily to be able to copy cl.hpp to the System folder. To disable SIP, restart the computer holding cmd+R, go to the Utilities menu and open a Terminal. On the Terminal, enter ```csrutil disable```, then restart the computer normally. After copying the file, you can enable SIP by repeating the process, but this time entering the command ```csrutil enable```.
+If you are using OSX 11.11 (El Capitan), you may need to disable System Integrity Protection (SIP) temporarily to be able to copy cl.hpp to the System folder. To disable SIP:
+
+1. Restart the computer holding cmd+R
+2. Go to the Utilities menu and open a Terminal 
+3. On the Terminal, enter ```csrutil disable```
+4. Then restart the computer normally. 
+
+After copying the file, you can enable SIP by repeating the process, but this time entering the command ```csrutil enable```.
 
 ### SDK
-You will also need an appropriate SDK installed for the GPU you have installed.  Most functions will work on the CPU but you likely are installing this to use a GPU.  I personally do not have a Mac so I am unable to provide further documentation at this time.  Would love any contributions by those with additional experience.
+Although this may work out of the box you may need an appropriate SDK installed for the GPU you have installed.  Most functions will work on the CPU but you likely are installing this to use a GPU.  I personally do not have a Mac so I am unable to provide further documentation at this time.  Would love any contributions by those with additional experience.
 
 ## R Install
 Once the above dependencies are met, you can install `gpuR`
