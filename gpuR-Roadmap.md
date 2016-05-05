@@ -11,6 +11,7 @@ General Roadmap for gpuR development.  Subject to changing as needed either to m
 ## gpuR 1.3.x
 
 ### Planned Features
+* Accept custom OpenCL kernels
 * In-Place operations
 * Ability to `createContext` to choose multiple devices for context
 * Use of multiple GPU's on individual objects (within same context) 'automatically'
