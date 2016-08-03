@@ -10,7 +10,7 @@ General Roadmap for gpuR development.  Subject to changing as needed either to m
 - [x] Control over OpenCL context via `setContext` (i.e. allow use of desired platform/device for each object)
     - [ ] This will allow use of parallel functions such as `foreach` and `mclapply`
         * **Stalled until can find a way to handle XPtr objects in foreach/mclapply calls**
-- [ ] Try to get rid of `BH` - only minimally used and is a big package
+- [x] Try to get rid of `BH` - only minimally used and is a big package
 
 ## gpuR 1.3.x
 
