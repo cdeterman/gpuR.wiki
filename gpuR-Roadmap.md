@@ -5,7 +5,7 @@ General Roadmap for gpuR development.  Subject to changing as needed either to m
 ### Planned Features
 - [ ]  Add Factorizations
     - [ ] QR
-    - [ ] SVD 
+    - [x] SVD 
     - [ ] Cholesky
 - [x] Control over OpenCL context via `setContext` (i.e. allow use of desired platform/device for each object)
     - [ ] This will allow use of parallel functions such as `foreach` and `mclapply`
