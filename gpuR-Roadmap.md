@@ -12,11 +12,13 @@ General Roadmap for gpuR development.  Subject to changing as needed either to m
         * **Stalled until can find a way to handle XPtr objects in foreach/mclapply calls**
 - [x] Try to get rid of `BH` - only minimally used and is a big package
 
-## gpuR 1.3.x
+## gpuR 2.0.x
 
 ### Planned Features
-- [ ] Accept custom OpenCL kernels
+- [x] Accept custom OpenCL kernels
 - [ ] In-Place operations
+
+## gpuR 2.1.x
 - [ ] Ability to `createContext` to choose multiple devices for context
 - [ ] Use of multiple GPU's on individual objects (within same context) 'automatically'
    * Likely just put in backend (if devices > 1 for object then 'chunk')
