@@ -97,3 +97,12 @@ devtools::install_github("cdeterman/gpuR")
 ```
 
 Once all these things are set you should be able to install the package and begin using your GPU :)
+
+
+## ROCM Platform
+ROCM is an open source platform for GPU computing.  You can find documentation and installation instructions [here](https://rocm.github.io/)
+As per [issue #104](https://github.com/cdeterman/gpuR/issues/104), the key for compiling `gpuR` on the platform is to set the location of the OpenCL library with
+
+```
+Sys.setenv(OPENCL_LIB="/opt/rocm/opencl/lib/x86_64",OPENCL_INC="/opt/rocm/opencl/include/")
+```
