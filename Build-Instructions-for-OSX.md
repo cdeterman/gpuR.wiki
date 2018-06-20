@@ -15,9 +15,9 @@ OpenCL should be present by default but you likely will not have the C++ API. Th
 
 You can download it on the Khronos downloads page [here](https://www.khronos.org/registry/cl/) which provides all the OpenCL headers. You will want whichever is the most recent version you currently have. To find this out, on a Mac OSX 10.10 you open the `/System/Library/Frameworks/OpenCL.framework/Headers/cl.h` file in your favorite text editor and find the `/* OpenCL Version */` section. Choose the highest version, download the corresponding `cl.hpp` file and put it in that directory.
 
-This is typically accomplished with the two following commands (OpenCL 1.2 example):
+This is typically accomplished with the two following commands (OpenCL 2.1 example):
 ```sh
-wget https://www.khronos.org/registry/cl/api/1.2/cl.hpp
+wget https://www.khronos.org/registry/cl/api/2.1/cl.hpp
 sudo mv cl.hpp /System/Library/Frameworks/OpenCL.framework/Headers/cl.hpp
 ```
 
