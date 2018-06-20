@@ -4,6 +4,8 @@ See [issue #85](https://github.com/cdeterman/gpuR/issues/85).  This is only has 
 ## pocl backend
 1. Negative base to fractional powers (e.g. (-2)^0.5).
     * This should return `nan` values but there is a bug in the pocl platform [issue 518](https://github.com/pocl/pocl/issues/518)
+    * Fixed in version >= 0.15
 
 2. Logs of negatives
     * This should return `nan` values but there is a bug in the pocl platform [issue 528](https://github.com/pocl/pocl/issues/528)
+    * Fixed in version >= 0.15
