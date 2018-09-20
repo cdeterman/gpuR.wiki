@@ -10,7 +10,7 @@ and opencl library (OpenCL.dll) respectively.
 ###<u>Installing an SDK</u>
 * AMD - The latest AMD SDK on their [website](http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-processing-app-sdk/)
 * NVIDIA - The latest CUDA SDK at [NVIDIA](https://developer.nvidia.com/cuda-downloads)
-* Intel - The latest Intel OpenCL drivers [website](https://software.intel.com/en-us/articles/opencl-drivers#deploy-section)
+* Intel - The latest Intel OpenCL drivers on their [website](https://software.intel.com/en-us/articles/opencl-drivers#deploy-section)
 
 You should be able to download and install your required SDK by following the installation instructions.
 
